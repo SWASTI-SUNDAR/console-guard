@@ -1,0 +1,61 @@
+{
+  "name": "@swasti-sundar/console-guard",
+  "version": "1.0.1",
+  "description": "Security-focused CLI that scans JavaScript/TypeScript codebases for console statements that may leak sensitive data, classifies them by risk level, and blocks risky commits via a pre-commit hook.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "console-guard": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "node --test --import tsx tests/*.test.ts",
+    "lint": "tsc --noEmit",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "console",
+    "console.log",
+    "security",
+    "lint",
+    "linter",
+    "static-analysis",
+    "pre-commit",
+    "git-hook",
+    "cli",
+    "secrets",
+    "credential-leak",
+    "devsecops",
+    "typescript",
+    "javascript"
+  ],
+  "author": "console-guard contributors",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "tsx": "^4.7.2",
+    "typescript": "^5.4.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SWASTI-SUNDAR/console-guard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SWASTI-SUNDAR/console-guard/issues"
+  },
+  "homepage": "https://github.com/SWASTI-SUNDAR/console-guard#readme"
+}

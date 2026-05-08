@@ -1,0 +1,10 @@
+src
+tests
+tsconfig.json
+.gitignore
+.editorconfig
+.github
+node_modules
+*.log
+console-guard-report.html
+coverage
